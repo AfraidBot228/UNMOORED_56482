@@ -1,0 +1,16 @@
+{
+	"Upgrades": [
+		{
+			"Id": "wiper",
+			"Name": "ОЧИСТИТЕЛЬ",
+			"Tip": "",
+			"CooldownSeconds": 3
+		},
+		{ "Id": "felt", "Name": "ВОЙЛОК", "CooldownSeconds": 0, "Tip": "Щелчки приборов ночью тише вдвое." },
+		{ "Id": "toolkit", "Name": "ИНСТРУМЕНТЫ", "CooldownSeconds": 0, "Tip": "В щитке предохранителей и проводов два вместо трёх." },
+		{ "Id": "oilcan", "Name": "МАСЛЁНКА", "CooldownSeconds": 0, "Tip": "Двигатель и лебёдка ночью тише вдвое." },
+		{ "Id": "pocketwatch", "Name": "ЧАСЫ", "CooldownSeconds": 0, "Tip": "Тикают за 5 секунд до его прихода." },
+		{ "Id": "battery", "Name": "БАТАРЕЯ", "CooldownSeconds": 0, "Tip": "В начале ночи +30 заряда." },
+		{ "Id": "scarf", "Name": "ШАРФ", "CooldownSeconds": 0, "Tip": "Воздуха на задержку дыхания вдвое больше." }
+	]
+}

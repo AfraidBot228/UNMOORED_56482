@@ -1,0 +1,16 @@
+{
+	"FromWatch": 2,
+	"Locked": "Познай бесконечность",
+	"Title": "Сделай по порядку:",
+	"Steps": [
+		{ "Action": "RadioCycle", "Text": "ЭФИР — выключи и снова включи приёмник" },
+		{ "Action": "LightDark", "Text": "ИНВЕНТАРЬ — погаси свет и сосчитай до трёх" },
+		{ "Action": "StopMidway", "Text": "КУРС — останови ход посреди пути" },
+		{ "Action": "EmptyLift", "Text": "НАХОДКИ — опусти лебёдку, где ничего нет" },
+		{ "Action": "Knock", "Text": "ДВЕРЬ — постучи три раза" }
+	],
+	"LightDarkSeconds": 3,
+	"KnockCount": 3,
+	"KnockWindowSeconds": 4,
+	"AwakeningScene": "awakening"
+}

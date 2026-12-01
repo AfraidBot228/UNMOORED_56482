@@ -1,0 +1,112 @@
+{
+	"Signals": [
+		{
+			"Id": "self_d1",
+			"Frequency": 24,
+			"Amplitude": 62,
+			"Strength": 1,
+			"DriftAmplitude": 1.2,
+			"DriftPeriod": 18,
+			"DecodeSeconds": 20,
+			"Bearing": 214,
+			"Text": "Это я. Ты меня не узнаешь, так надо. Делай, что говорит радио.",
+			"Optional": false
+		},
+		{
+			"Id": "self_n1",
+			"Frequency": 66,
+			"Amplitude": 30,
+			"Strength": 1,
+			"DriftAmplitude": 1.2,
+			"DriftPeriod": 15,
+			"DecodeSeconds": 20,
+			"Bearing": -1,
+			"Text": "Если он у окна, не двигайся. Он не видит, только слушает.",
+			"Optional": false
+		},
+		{
+			"Id": "opt_d2",
+			"Frequency": 88,
+			"Amplitude": 86,
+			"Strength": 0.45,
+			"DriftAmplitude": 1.8,
+			"DriftPeriod": 10,
+			"DecodeSeconds": 25,
+			"Bearing": -1,
+			"Text": "Список покупок на двоих я так и не выбросил. Он в куртке, которой больше нет.",
+			"Optional": true
+		},
+		{
+			"Id": "opt_d3",
+			"Frequency": 40,
+			"Amplitude": 54,
+			"Strength": 0.45,
+			"DriftAmplitude": 1.8,
+			"DriftPeriod": 12,
+			"DecodeSeconds": 25,
+			"Bearing": 128,
+			"Text": "Дверь не заперта и никогда не была.",
+			"Optional": true
+		},
+		{
+			"Id": "self_d4",
+			"Frequency": 68,
+			"Amplitude": 22,
+			"Strength": 1,
+			"DriftAmplitude": 1.8,
+			"DriftPeriod": 14,
+			"DecodeSeconds": 22.5,
+			"Bearing": 37,
+			"Text": "Ты опять считаешь дни. Я тоже считал: их всегда пять.",
+			"Optional": false
+		},
+		{
+			"Id": "self_n4",
+			"Frequency": 76,
+			"Amplitude": 70,
+			"Strength": 1,
+			"DriftAmplitude": 1.8,
+			"DriftPeriod": 15,
+			"DecodeSeconds": 22.5,
+			"Bearing": -1,
+			"Text": "Он не злой: хочет, чтобы всё было как раньше. Не отвечай ему.",
+			"Optional": false
+		},
+		{
+			"Id": "self_d5a",
+			"Frequency": 18,
+			"Amplitude": 38,
+			"Strength": 1,
+			"DriftAmplitude": 1.5,
+			"DriftPeriod": 16,
+			"DecodeSeconds": 18,
+			"Bearing": -1,
+			"Text": "На мосту горели два фонаря, один мигал. Я смотрел на него, а не на дорогу.",
+			"Optional": false
+		},
+		{
+			"Id": "self_d5b",
+			"Frequency": 58,
+			"Amplitude": 78,
+			"Strength": 1,
+			"DriftAmplitude": 1.5,
+			"DriftPeriod": 14,
+			"DecodeSeconds": 18,
+			"Bearing": -1,
+			"Text": "Завтра вместо него придёт тот, кого ты знаешь. Не оборачивайся сразу.",
+			"Optional": false
+		},
+		{
+			"Id": "opt_d5",
+			"Frequency": 90,
+			"Amplitude": 14,
+			"Strength": 0.45,
+			"DriftAmplitude": 1.8,
+			"DriftPeriod": 10,
+			"DecodeSeconds": 25,
+			"Bearing": -1,
+			"Text": "Тебе не надо чинить это вечно.",
+			"Optional": true
+		}
+	]
+}

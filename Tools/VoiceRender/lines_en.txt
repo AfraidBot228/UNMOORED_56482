@@ -1,0 +1,14 @@
+# Реплики на английском. Формат: id, голос, текст — через табуляцию. Голос A — радио и врач (KEIRO ethereal), B — медсестра (Kumi).
+# Тексты — переводы из Content/Data/en.json. Поменяли текст — поправить здесь и удалить Projects/<id>_en.ustx.
+radio_d1	A	Good morning. It's quiet today. Receive a signal at the Radio post. No course needed [n iy d ih d], we're holding position.
+radio_d2	A	Good morning. It's quiet today. There's a sunken barge beneath you: lift the cargo. The second cargo is at course zero four one. And check the receiver, it's…
+radio_d3	A	Good morning. It's quiet today. Course one five two, lift the cargo when you get there. Repair the engine.
+radio_d4	A	Good morning. It's quiet today. Course zero eight seven. Receive a signal, lift the cargo. One fault.
+radio_d5	A	Good morning. It's quiet today. Course three one zero. Two signals, cargo, one fault. It's quiet today. It's quiet today.
+ward_1	A	Good morning. It's quiet today.
+ward_2	B	Is this the one from the bridge?
+ward_3	A	Yes. After a break-up he drove off at night in a downpour and skidded. They pulled him out of the water. He hasn't come round since.
+ward_4	B	How long now?
+ward_5	A	Day five.
+ward_6	B	Look, his pulse is going up.
+ward_7	A	He's waking up.

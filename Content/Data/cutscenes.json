@@ -1,0 +1,986 @@
+{
+	"Opening": "opening",
+	"Dusk": "dusk",
+	"Dawn": "dawn",
+	"Scenes": [
+		{
+			"Id": "opening",
+			"Blocking": true,
+			"Music": "none",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": -6, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Lids", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Blur", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.6, "Do": "Lids", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.4, "Value": 0.22, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.4, "Do": "Lids", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.7, "Value": 0.04, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.4, "Do": "Lids", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.2, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.4, "Do": "Blur", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.2, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.6, "Do": "Look", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": -3, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.05, "Do": "Sound", "Target": "gasp", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.1, "Do": "Lids", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.25, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.1, "Do": "Blur", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.5, "Do": "Look", "Target": "", "Yaw": -80, "ToYaw": -80, "Pitch": -9, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.25, "Do": "Lids", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.09, "Value": 0.05, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.36, "Do": "Lids", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.16, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.6, "Do": "Look", "Target": "", "Yaw": 85, "ToYaw": 85, "Pitch": -8, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 5.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.5, "Do": "Figure", "Target": "shade", "Yaw": -172.44, "ToYaw": -172.44, "Pitch": 0, "Distance": 911.9, "ToDistance": 911.9, "Height": -330, "ToHeight": -90, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 16.5, "Do": "Figure", "Target": "shade", "Yaw": -172.44, "ToYaw": -172.44, "Pitch": 0, "Distance": 911.9, "ToDistance": 911.9, "Height": -90, "ToHeight": 40, "Seconds": 2.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18.6, "Do": "Look", "Target": "", "Yaw": 95, "ToYaw": 95, "Pitch": -26, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18.9, "Do": "Figure", "Target": "shade", "Yaw": -172.44, "ToYaw": -171.92, "Pitch": 0, "Distance": 911.9, "ToDistance": 853.5, "Height": 40, "ToHeight": 40, "Seconds": 1.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 20.1, "Do": "Figure", "Target": "shade", "Yaw": -171.92, "ToYaw": -171.25, "Pitch": 0, "Distance": 853.5, "ToDistance": 789.2, "Height": 40, "ToHeight": 40, "Seconds": 1.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 21, "Do": "Look", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": 3.7, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 26, "Do": "Walk", "Target": "", "Yaw": 180, "ToYaw": 0, "Pitch": 0, "Distance": 60, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.3, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 27.9, "Do": "Walk", "Target": "", "Yaw": 180, "ToYaw": 0, "Pitch": 0, "Distance": 112, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.3, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 29.3, "Do": "Walk", "Target": "", "Yaw": 180, "ToYaw": 0, "Pitch": 0, "Distance": 145, "ToDistance": 0, "Height": 9, "ToHeight": 0, "Seconds": 1.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 30.6, "Do": "Sound", "Target": "heartbeat", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 31.7, "Do": "Sound", "Target": "heartbeat", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 33.5, "Do": "Tape", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 21.9, "Value": 0, "Text": "ВХОДЯЩЕЕ · БЕЗ ПОЗЫВНОГО", "Voice": "", "Clip": "" },
+				{ "At": 33.5, "Do": "Look", "Target": "", "Yaw": -27.7, "ToYaw": 0, "Pitch": -17, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 34.5, "Do": "Walk", "Target": "", "Yaw": -66.4, "ToYaw": 0, "Pitch": 0, "Distance": 34.9, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.7, "Value": 3, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 34.6, "Do": "Look", "Target": "", "Yaw": -63, "ToYaw": 0, "Pitch": -30, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 35, "Do": "Text", "Target": "БЕЗ ПОЗЫВНОГО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3.2, "Value": 0, "Text": "Наконец-то. Ты очень долго не выходил на связь.", "Voice": "radio", "Clip": "" },
+				{ "At": 37, "Do": "Figure", "Target": "shade", "Yaw": -171.25, "ToYaw": -171.92, "Pitch": 0, "Distance": 789.2, "ToDistance": 853.5, "Height": 40, "ToHeight": 40, "Seconds": 1.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 37.3, "Do": "Walk", "Target": "", "Yaw": -63.4, "ToYaw": 0, "Pitch": 0, "Distance": 49.2, "ToDistance": 0, "Height": -22, "ToHeight": 0, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 37.3, "Do": "Look", "Target": "", "Yaw": -63.5, "ToYaw": 0, "Pitch": -28, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 38.3, "Do": "Figure", "Target": "shade", "Yaw": -171.92, "ToYaw": -172.44, "Pitch": 0, "Distance": 853.5, "ToDistance": 911.9, "Height": 40, "ToHeight": 40, "Seconds": 1.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 38.6, "Do": "Text", "Target": "БЕЗ ПОЗЫВНОГО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.8, "Value": 0, "Text": "Похоже, в плавании ты ударился головой.", "Voice": "radio", "Clip": "" },
+				{ "At": 39.5, "Do": "Figure", "Target": "shade", "Yaw": -172.44, "ToYaw": -172.44, "Pitch": 0, "Distance": 911.9, "ToDistance": 911.9, "Height": 40, "ToHeight": -330, "Seconds": 0.7, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 39.8, "Do": "Particles", "Target": "plunge", "Yaw": -172.44, "ToYaw": -172.44, "Pitch": 0, "Distance": 911.9, "ToDistance": 911.9, "Height": -150, "ToHeight": -150, "Seconds": 1, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 40.3, "Do": "Look", "Target": "", "Yaw": -150, "ToYaw": 0, "Pitch": 2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 40.5, "Do": "Hide", "Target": "shade", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 41.7, "Do": "Look", "Target": "", "Yaw": -63.5, "ToYaw": 0, "Pitch": -28, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 41.8, "Do": "Text", "Target": "БЕЗ ПОЗЫВНОГО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.2, "Value": 0, "Text": "Помнишь что-нибудь?", "Voice": "radio", "Clip": "" },
+				{ "At": 42.6, "Do": "Look", "Target": "", "Yaw": -53.5, "ToYaw": 0, "Pitch": -28, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 42.9, "Do": "Look", "Target": "", "Yaw": -73, "ToYaw": 0, "Pitch": -28, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.38, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 43.28, "Do": "Look", "Target": "", "Yaw": -55.5, "ToYaw": 0, "Pitch": -28, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.36, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 43.64, "Do": "Look", "Target": "", "Yaw": -70, "ToYaw": 0, "Pitch": -28, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.32, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 43.96, "Do": "Look", "Target": "", "Yaw": -63.5, "ToYaw": 0, "Pitch": -28, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 44.5, "Do": "Text", "Target": "БЕЗ ПОЗЫВНОГО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 6, "Value": 0, "Text": "Ничего, бывает. Ты моряк, это твоё судно. Ловишь сигналы и передаёшь их людям снаружи. Они ждут.", "Voice": "radio", "Clip": "" },
+				{ "At": 50.8, "Do": "Text", "Target": "БЕЗ ПОЗЫВНОГО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4.6, "Value": 0, "Text": "Если хочешь вернуться на сушу, закончи вахту. А пока твоё место здесь.", "Voice": "radio", "Clip": "" },
+				{ "At": 55.6, "Do": "Walk", "Target": "", "Yaw": -66.4, "ToYaw": 0, "Pitch": 0, "Distance": 34.9, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 55.6, "Do": "Look", "Target": "", "Yaw": 177, "ToYaw": 0, "Pitch": 4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 56.5, "Do": "Walk", "Target": "", "Yaw": -174.8, "ToYaw": 0, "Pitch": 0, "Distance": 88.4, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 2, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 58.6, "Do": "Walk", "Target": "", "Yaw": -177.95, "ToYaw": 0, "Pitch": 0, "Distance": 112.07, "ToDistance": 0, "Height": 6, "ToHeight": 0, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 61, "Do": "Look", "Target": "", "Yaw": -90, "ToYaw": 0, "Pitch": -18, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 61.2, "Do": "Walk", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.2, "Value": 2, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "dusk",
+			"Blocking": true,
+			"Music": "night",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": -18, "ToYaw": -18, "Pitch": -4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.3, "Do": "Daylight", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 6.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1, "Do": "Dusk", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.8, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3, "Do": "Look", "Target": "", "Yaw": -10, "ToYaw": -10, "Pitch": -3, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.8, "Do": "Dusk", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.6, "Do": "Sound", "Target": "hull_groan", "Yaw": 90, "ToYaw": 90, "Pitch": 0, "Distance": 400, "ToDistance": 400, "Height": -50, "ToHeight": -50, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "dawn",
+			"Blocking": true,
+			"Music": "none",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 10, "ToYaw": 10, "Pitch": -4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.4, "Do": "Daylight", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 6.2, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.8, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3.2, "Value": 0.35, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.6, "Do": "Sound", "Target": "breath_out", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.5, "Do": "Look", "Target": "", "Yaw": 2, "ToYaw": 2, "Pitch": -6, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3.1, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "arrival",
+			"Blocking": true,
+			"Music": "night",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 40, "ToYaw": 40, "Pitch": -6, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.5, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.2, "Do": "Figure", "Target": "buoy", "Yaw": -40, "ToYaw": 44, "Pitch": 0, "Distance": 1500, "ToDistance": 1400, "Height": -150, "ToHeight": -150, "Seconds": 13, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.2, "Do": "Particles", "Target": "plunge", "Yaw": 32, "ToYaw": 32, "Pitch": 0, "Distance": 950, "ToDistance": 950, "Height": -150, "ToHeight": -150, "Seconds": 1.2, "Value": 1.2, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.5, "Do": "Flicker", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.4, "Do": "Look", "Target": "", "Yaw": 58, "ToYaw": 58, "Pitch": -7, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4, "Do": "Figure", "Target": "monster", "Yaw": 68.7, "ToYaw": 68.7, "Pitch": 0, "Distance": 329.6, "ToDistance": 329.6, "Height": -330, "ToHeight": -90, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5, "Do": "Figure", "Target": "monster", "Yaw": 68.7, "ToYaw": 68.7, "Pitch": 0, "Distance": 329.6, "ToDistance": 329.6, "Height": -90, "ToHeight": 40, "Seconds": 2.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7.6, "Do": "Figure", "Target": "monster", "Yaw": 68.7, "ToYaw": 63.7, "Pitch": 0, "Distance": 329.6, "ToDistance": 271, "Height": 40, "ToHeight": 40, "Seconds": 1.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9.6, "Do": "Figure", "Target": "monster", "Yaw": 63.7, "ToYaw": 136.9, "Pitch": 0, "Distance": 271, "ToDistance": 355.9, "Height": 40, "ToHeight": 40, "Seconds": 4.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9.9, "Do": "Look", "Target": "", "Yaw": 100, "ToYaw": 100, "Pitch": -7, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.3, "Do": "Hide", "Target": "monster", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.4, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.4, "Do": "Hide", "Target": "buoy", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "departure",
+			"Blocking": true,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": -90, "ToYaw": -90, "Pitch": -8, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.3, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Figure", "Target": "lantern", "Yaw": -140, "ToYaw": -42, "Pitch": 0, "Distance": 1800, "ToDistance": 1600, "Height": -150, "ToHeight": -150, "Seconds": 16, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.5, "Do": "Figure", "Target": "monster", "Yaw": -136.9, "ToYaw": -99.3, "Pitch": 0, "Distance": 355.9, "ToDistance": 246.3, "Height": 40, "ToHeight": 40, "Seconds": 3.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6, "Do": "Figure", "Target": "monster", "Yaw": -99.3, "ToYaw": -97.4, "Pitch": 0, "Distance": 246.3, "ToDistance": 309.6, "Height": 40, "ToHeight": 40, "Seconds": 1.1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7.1, "Do": "Figure", "Target": "monster", "Yaw": -97.4, "ToYaw": -97.4, "Pitch": 0, "Distance": 309.6, "ToDistance": 309.6, "Height": 40, "ToHeight": -40, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7.9, "Do": "Figure", "Target": "monster", "Yaw": -97.4, "ToYaw": -97.4, "Pitch": 0, "Distance": 309.6, "ToDistance": 309.6, "Height": -40, "ToHeight": -330, "Seconds": 0.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8, "Do": "Particles", "Target": "plunge", "Yaw": -97.4, "ToYaw": -97.4, "Pitch": 0, "Distance": 309.6, "ToDistance": 309.6, "Height": -150, "ToHeight": -150, "Seconds": 1, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.6, "Do": "Hide", "Target": "monster", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 10, "Do": "Look", "Target": "", "Yaw": -90, "ToYaw": -90, "Pitch": -5, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 16.2, "Do": "Hide", "Target": "lantern", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "whale",
+			"Blocking": true,
+			"Music": "night",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": -16, "ToYaw": -16, "Pitch": -3, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 1.2, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1, "Do": "Figure", "Target": "kraken", "Yaw": 17, "ToYaw": 15, "Pitch": 0, "Distance": 3000, "ToDistance": 2900, "Height": -1000, "ToHeight": -420, "Seconds": 6, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.2, "Do": "Sound", "Target": "hull_groan", "Yaw": 15, "ToYaw": 15, "Pitch": 0, "Distance": 2900, "ToDistance": 2900, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Figure", "Target": "tentacle", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 1300, "ToDistance": 1300, "Height": -1100, "ToHeight": -230, "Seconds": 3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.2, "Do": "Particles", "Target": "spray", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 1300, "ToDistance": 1300, "Height": -150, "ToHeight": -150, "Seconds": 2.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.6, "Do": "Look", "Target": "", "Yaw": -16, "ToYaw": -16, "Pitch": 1, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5.4, "Do": "Figure", "Target": "hand", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 1500, "ToDistance": 1500, "Height": -1250, "ToHeight": 200, "Seconds": 2.2, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5.6, "Do": "Particles", "Target": "spray", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 1500, "ToDistance": 1500, "Height": -150, "ToHeight": -150, "Seconds": 2, "Value": 1.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7.6, "Do": "Figure", "Target": "hand", "Yaw": -30, "ToYaw": -30, "Pitch": -38, "Distance": 1500, "ToDistance": 1460, "Height": 200, "ToHeight": 200, "Seconds": 0.9, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7.9, "Do": "Shake", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7.9, "Do": "Sound", "Target": "hull_groan", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 600, "ToDistance": 600, "Height": -100, "ToHeight": -100, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8, "Do": "Particles", "Target": "drips", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 60, "ToDistance": 60, "Height": 215, "ToHeight": 215, "Seconds": 2.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.5, "Do": "Figure", "Target": "hand", "Yaw": -30, "ToYaw": -30, "Pitch": -38, "Distance": 1460, "ToDistance": 1460, "Height": 200, "ToHeight": -1250, "Seconds": 2.6, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.6, "Do": "Look", "Target": "", "Yaw": -16, "ToYaw": -16, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Figure", "Target": "kraken", "Yaw": 15, "ToYaw": 15, "Pitch": 0, "Distance": 2900, "ToDistance": 3000, "Height": -420, "ToHeight": -1000, "Seconds": 4, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9.2, "Do": "Particles", "Target": "spray", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 1440, "ToDistance": 1440, "Height": -150, "ToHeight": -150, "Seconds": 1.6, "Value": 1.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9.4, "Do": "Figure", "Target": "tentacle", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 1300, "ToDistance": 1300, "Height": -230, "ToHeight": -1100, "Seconds": 2.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 10.6, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12, "Do": "Hide", "Target": "hand", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12, "Do": "Hide", "Target": "tentacle", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13, "Do": "Look", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13.2, "Do": "Hide", "Target": "kraken", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 17.8, "Do": "Figure", "Target": "monster", "Yaw": 178.4, "ToYaw": 178.4, "Pitch": 0, "Distance": 905.3, "ToDistance": 905.3, "Height": -330, "ToHeight": -100, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18.8, "Do": "Figure", "Target": "monster", "Yaw": 178.4, "ToYaw": 178.4, "Pitch": 0, "Distance": 905.3, "ToDistance": 905.3, "Height": -100, "ToHeight": 40, "Seconds": 2.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 21.4, "Do": "Figure", "Target": "monster", "Yaw": 178.4, "ToYaw": 178.3, "Pitch": 0, "Distance": 905.3, "ToDistance": 845.4, "Height": 40, "ToHeight": 40, "Seconds": 1.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 23.1, "Do": "Figure", "Target": "monster", "Yaw": 178.3, "ToYaw": 180, "Pitch": 0, "Distance": 845.4, "ToDistance": 240, "Height": 40, "ToHeight": 40, "Seconds": 7, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 30.2, "Do": "Flicker", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 30.6, "Do": "Figure", "Target": "monster", "Yaw": 180, "ToYaw": 180, "Pitch": -7, "Distance": 240, "ToDistance": 240, "Height": 40, "ToHeight": 40, "Seconds": 0.12, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 30.6, "Do": "Sound", "Target": "knock", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 190, "ToDistance": 190, "Height": 130, "ToHeight": 130, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 30.75, "Do": "Figure", "Target": "monster", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 240, "ToDistance": 240, "Height": 40, "ToHeight": 40, "Seconds": 0.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 31.3, "Do": "Figure", "Target": "monster", "Yaw": 180, "ToYaw": 180, "Pitch": -7, "Distance": 240, "ToDistance": 240, "Height": 40, "ToHeight": 40, "Seconds": 0.12, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 31.3, "Do": "Sound", "Target": "knock", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 190, "ToDistance": 190, "Height": 130, "ToHeight": 130, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 31.45, "Do": "Figure", "Target": "monster", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 240, "ToDistance": 240, "Height": 40, "ToHeight": 40, "Seconds": 0.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 32, "Do": "Figure", "Target": "monster", "Yaw": 180, "ToYaw": 180, "Pitch": -7, "Distance": 240, "ToDistance": 240, "Height": 40, "ToHeight": 40, "Seconds": 0.12, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 32, "Do": "Sound", "Target": "knock", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 190, "ToDistance": 190, "Height": 130, "ToHeight": 130, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 32.15, "Do": "Figure", "Target": "monster", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 240, "ToDistance": 240, "Height": 40, "ToHeight": 40, "Seconds": 0.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 32.8, "Do": "Figure", "Target": "monster", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 240, "ToDistance": 290, "Height": 40, "ToHeight": 40, "Seconds": 1.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 37, "Do": "Figure", "Target": "monster", "Yaw": 180, "ToYaw": -176.6, "Pitch": 0, "Distance": 290, "ToDistance": 846.5, "Height": 40, "ToHeight": 40, "Seconds": 5.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 37.4, "Do": "Walk", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 70, "ToDistance": 70, "Height": 0, "ToHeight": 0, "Seconds": 1.4, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 39, "Do": "Walk", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 145, "ToDistance": 145, "Height": 9, "ToHeight": 9, "Seconds": 1.8, "Value": 2, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 42.5, "Do": "Figure", "Target": "monster", "Yaw": -176.6, "ToYaw": -176.8, "Pitch": 0, "Distance": 846.5, "ToDistance": 906.4, "Height": 40, "ToHeight": 40, "Seconds": 1.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 43.7, "Do": "Figure", "Target": "monster", "Yaw": -176.8, "ToYaw": -176.8, "Pitch": 0, "Distance": 906.4, "ToDistance": 906.4, "Height": 40, "ToHeight": -330, "Seconds": 0.7, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 44, "Do": "Particles", "Target": "plunge", "Yaw": -176.8, "ToYaw": -176.8, "Pitch": 0, "Distance": 906.4, "ToDistance": 906.4, "Height": -150, "ToHeight": -150, "Seconds": 1, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 44.5, "Do": "Hide", "Target": "monster", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 45.4, "Do": "Walk", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 70, "ToDistance": 70, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 2, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 47.2, "Do": "Walk", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 48.8, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "door_out",
+			"Blocking": true,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Figure", "Target": "monster", "Yaw": 168.69, "ToYaw": 168.69, "Pitch": 0, "Distance": 265.15, "ToDistance": 265.15, "Height": 40, "ToHeight": 40, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.4, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.2, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3, "Do": "Flicker", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.6, "Do": "Door", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.4, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.2, "Do": "Figure", "Target": "monster", "Yaw": 168.69, "ToYaw": 180, "Pitch": 0, "Distance": 265.15, "ToDistance": 230, "Height": 40, "ToHeight": 40, "Seconds": 1.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.4, "Do": "Look", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": 5, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 11, "Do": "Figure", "Target": "monster", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 230, "ToDistance": 330, "Height": 40, "ToHeight": 40, "Seconds": 1.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.6, "Do": "Figure", "Target": "monster", "Yaw": 180, "ToYaw": -176.6, "Pitch": 0, "Distance": 330, "ToDistance": 846.5, "Height": 40, "ToHeight": 40, "Seconds": 5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.8, "Do": "Look", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 17.6, "Do": "Figure", "Target": "monster", "Yaw": -176.6, "ToYaw": -176.8, "Pitch": 0, "Distance": 846.5, "ToDistance": 906.4, "Height": 40, "ToHeight": 40, "Seconds": 1.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18.8, "Do": "Figure", "Target": "monster", "Yaw": -176.8, "ToYaw": -176.8, "Pitch": 0, "Distance": 906.4, "ToDistance": 906.4, "Height": 40, "ToHeight": -330, "Seconds": 0.7, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 19.1, "Do": "Particles", "Target": "plunge", "Yaw": -176.8, "ToYaw": -176.8, "Pitch": 0, "Distance": 906.4, "ToDistance": 906.4, "Height": -150, "ToHeight": -150, "Seconds": 1, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 19.6, "Do": "Hide", "Target": "monster", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 20.2, "Do": "Door", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 22.4, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 22.4, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "creature",
+			"Blocking": true,
+			"Music": "night",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": -8, "ToYaw": -8, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.4, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1, "Do": "Figure", "Target": "trawler", "Yaw": -42, "ToYaw": 42, "Pitch": 0, "Distance": 8000, "ToDistance": 7500, "Height": -150, "ToHeight": -150, "Seconds": 15, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.5, "Do": "Figure", "Target": "creature", "Yaw": -24, "ToYaw": -24, "Pitch": 0, "Distance": 2800, "ToDistance": 2800, "Height": -330, "ToHeight": -110, "Seconds": 3.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.5, "Do": "Figure", "Target": "arm", "Yaw": -24, "ToYaw": -24, "Pitch": 0, "Distance": 2800, "ToDistance": 2800, "Height": 40, "ToHeight": 40, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.6, "Do": "Particles", "Target": "spray", "Yaw": -24, "ToYaw": -24, "Pitch": 0, "Distance": 2800, "ToDistance": 2800, "Height": -150, "ToHeight": -150, "Seconds": 2, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.6, "Do": "Sound", "Target": "splash", "Yaw": -24, "ToYaw": -24, "Pitch": 0, "Distance": 2800, "ToDistance": 2800, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.6, "Do": "Look", "Target": "", "Yaw": -20, "ToYaw": -20, "Pitch": -1, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.45, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.5, "Do": "Figure", "Target": "arm", "Yaw": -24, "ToYaw": -24, "Pitch": 0, "Distance": 2800, "ToDistance": 2800, "Height": 40, "ToHeight": 110, "Seconds": 1.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7.6, "Do": "Figure", "Target": "monster", "Yaw": 72.8, "ToYaw": 72.8, "Pitch": 0, "Distance": 321.4, "ToDistance": 321.4, "Height": -330, "ToHeight": -90, "Seconds": 0.9, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.2, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.2, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.2, "Do": "Look", "Target": "", "Yaw": 70, "ToYaw": 70, "Pitch": -6, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.5, "Do": "Flicker", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.5, "Do": "Figure", "Target": "monster", "Yaw": 72.8, "ToYaw": 72.8, "Pitch": 0, "Distance": 321.4, "ToDistance": 321.4, "Height": -90, "ToHeight": 40, "Seconds": 2.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12, "Do": "Look", "Target": "", "Yaw": -20, "ToYaw": -20, "Pitch": -1, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.2, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 0.45, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13.8, "Do": "Figure", "Target": "arm", "Yaw": -24, "ToYaw": -24, "Pitch": 0, "Distance": 2800, "ToDistance": 2800, "Height": 110, "ToHeight": 40, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.8, "Do": "Figure", "Target": "monster", "Yaw": 72.8, "ToYaw": 72.8, "Pitch": 0, "Distance": 321.4, "ToDistance": 321.4, "Height": 40, "ToHeight": -40, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.6, "Do": "Figure", "Target": "monster", "Yaw": 72.8, "ToYaw": 72.8, "Pitch": 0, "Distance": 321.4, "ToDistance": 321.4, "Height": -40, "ToHeight": -330, "Seconds": 0.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.8, "Do": "Particles", "Target": "plunge", "Yaw": 72.8, "ToYaw": 72.8, "Pitch": 0, "Distance": 321.4, "ToDistance": 321.4, "Height": -150, "ToHeight": -150, "Seconds": 1, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 16, "Do": "Crumble", "Target": "creature", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 16.1, "Do": "Hide", "Target": "trawler", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 17.5, "Do": "Hide", "Target": "monster", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 19.5, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.2, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 19.8, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 20.8, "Do": "Hide", "Target": "creature", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 20.8, "Do": "Hide", "Target": "arm", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "monster_leaves",
+			"Blocking": true,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 90, "ToYaw": 90, "Pitch": -6, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.3, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.5, "Do": "Figure", "Target": "monster", "Yaw": 136.9, "ToYaw": 83, "Pitch": 0, "Distance": 355.9, "ToDistance": 244.8, "Height": 40, "ToHeight": 40, "Seconds": 4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.5, "Do": "Figure", "Target": "monster", "Yaw": 83, "ToYaw": 79.8, "Pitch": 0, "Distance": 244.8, "ToDistance": 311.9, "Height": 40, "ToHeight": 40, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5.5, "Do": "Figure", "Target": "monster", "Yaw": 79.8, "ToYaw": 79.8, "Pitch": 0, "Distance": 311.9, "ToDistance": 311.9, "Height": 40, "ToHeight": -330, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5.9, "Do": "Particles", "Target": "plunge", "Yaw": 79.8, "ToYaw": 79.8, "Pitch": 0, "Distance": 311.9, "ToDistance": 311.9, "Height": -150, "ToHeight": -150, "Seconds": 1, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.4, "Do": "Hide", "Target": "monster", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7.5, "Do": "Look", "Target": "", "Yaw": 90, "ToYaw": 90, "Pitch": -6, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "crowd",
+			"Blocking": true,
+			"Music": "night",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": -90, "ToYaw": -90, "Pitch": -8, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Figure", "Target": "crowd1", "Yaw": -111.3, "ToYaw": -111.3, "Pitch": 0, "Distance": 329.6, "ToDistance": 329.6, "Height": -330, "ToHeight": -90, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Figure", "Target": "crowd6", "Yaw": 98.3, "ToYaw": 98.3, "Pitch": 0, "Distance": 310.3, "ToDistance": 310.3, "Height": -330, "ToHeight": -90, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.1, "Do": "Figure", "Target": "crowd3", "Yaw": -81.7, "ToYaw": -81.7, "Pitch": 0, "Distance": 310.3, "ToDistance": 310.3, "Height": -330, "ToHeight": -90, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.1, "Do": "Figure", "Target": "crowd8", "Yaw": 68.7, "ToYaw": 68.7, "Pitch": 0, "Distance": 329.6, "ToDistance": 329.6, "Height": -330, "ToHeight": -90, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.2, "Do": "Figure", "Target": "crowd5", "Yaw": 112.2, "ToYaw": 112.2, "Pitch": 0, "Distance": 331.5, "ToDistance": 331.5, "Height": -330, "ToHeight": -90, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.3, "Do": "Figure", "Target": "crowd2", "Yaw": -97.4, "ToYaw": -97.4, "Pitch": 0, "Distance": 309.6, "ToDistance": 309.6, "Height": -330, "ToHeight": -90, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.4, "Do": "Figure", "Target": "crowd7", "Yaw": 82.6, "ToYaw": 82.6, "Pitch": 0, "Distance": 309.6, "ToDistance": 309.6, "Height": -330, "ToHeight": -90, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.5, "Do": "Figure", "Target": "crowd4", "Yaw": -67.8, "ToYaw": -67.8, "Pitch": 0, "Distance": 331.5, "ToDistance": 331.5, "Height": -330, "ToHeight": -90, "Seconds": 0.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.8, "Do": "Figure", "Target": "crowd1", "Yaw": -111.3, "ToYaw": -111.3, "Pitch": 0, "Distance": 329.6, "ToDistance": 329.6, "Height": -90, "ToHeight": 40, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.8, "Do": "Figure", "Target": "crowd6", "Yaw": 98.3, "ToYaw": 98.3, "Pitch": 0, "Distance": 310.3, "ToDistance": 310.3, "Height": -90, "ToHeight": 40, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.9, "Do": "Figure", "Target": "crowd3", "Yaw": -81.7, "ToYaw": -81.7, "Pitch": 0, "Distance": 310.3, "ToDistance": 310.3, "Height": -90, "ToHeight": 40, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.9, "Do": "Figure", "Target": "crowd8", "Yaw": 68.7, "ToYaw": 68.7, "Pitch": 0, "Distance": 329.6, "ToDistance": 329.6, "Height": -90, "ToHeight": 40, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3, "Do": "Figure", "Target": "crowd5", "Yaw": 112.2, "ToYaw": 112.2, "Pitch": 0, "Distance": 331.5, "ToDistance": 331.5, "Height": -90, "ToHeight": 40, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3, "Do": "Figure", "Target": "creature", "Yaw": -24, "ToYaw": -24, "Pitch": 0, "Distance": 2600, "ToDistance": 2600, "Height": -330, "ToHeight": -110, "Seconds": 3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.1, "Do": "Figure", "Target": "crowd2", "Yaw": -97.4, "ToYaw": -97.4, "Pitch": 0, "Distance": 309.6, "ToDistance": 309.6, "Height": -90, "ToHeight": 40, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.1, "Do": "Particles", "Target": "spray", "Yaw": -24, "ToYaw": -24, "Pitch": 0, "Distance": 2600, "ToDistance": 2600, "Height": -150, "ToHeight": -150, "Seconds": 1.5, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.2, "Do": "Figure", "Target": "crowd7", "Yaw": 82.6, "ToYaw": 82.6, "Pitch": 0, "Distance": 309.6, "ToDistance": 309.6, "Height": -90, "ToHeight": 40, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.3, "Do": "Figure", "Target": "crowd4", "Yaw": -67.8, "ToYaw": -67.8, "Pitch": 0, "Distance": 331.5, "ToDistance": 331.5, "Height": -90, "ToHeight": 40, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4, "Do": "Look", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": -8, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.8, "Do": "Figure", "Target": "crowd1", "Yaw": -111.3, "ToYaw": -116.3, "Pitch": 0, "Distance": 329.6, "ToDistance": 271, "Height": 40, "ToHeight": 40, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.8, "Do": "Figure", "Target": "crowd6", "Yaw": 98.3, "ToYaw": 100.5, "Pitch": 0, "Distance": 310.3, "ToDistance": 247.1, "Height": 40, "ToHeight": 40, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.9, "Do": "Figure", "Target": "crowd3", "Yaw": -81.7, "ToYaw": -79.5, "Pitch": 0, "Distance": 310.3, "ToDistance": 247.1, "Height": 40, "ToHeight": 40, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.9, "Do": "Figure", "Target": "crowd8", "Yaw": 68.7, "ToYaw": 63.7, "Pitch": 0, "Distance": 329.6, "ToDistance": 271, "Height": 40, "ToHeight": 40, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5, "Do": "Figure", "Target": "crowd5", "Yaw": 112.2, "ToYaw": 117.2, "Pitch": 0, "Distance": 331.5, "ToDistance": 273.3, "Height": 40, "ToHeight": 40, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5.1, "Do": "Figure", "Target": "crowd2", "Yaw": -97.4, "ToYaw": -99.3, "Pitch": 0, "Distance": 309.6, "ToDistance": 246.3, "Height": 40, "ToHeight": 40, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5.2, "Do": "Figure", "Target": "crowd7", "Yaw": 82.6, "ToYaw": 80.7, "Pitch": 0, "Distance": 309.6, "ToDistance": 246.3, "Height": 40, "ToHeight": 40, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5.3, "Do": "Figure", "Target": "crowd4", "Yaw": -67.8, "ToYaw": -62.8, "Pitch": 0, "Distance": 331.5, "ToDistance": 273.3, "Height": 40, "ToHeight": 40, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7, "Do": "Look", "Target": "", "Yaw": 90, "ToYaw": 90, "Pitch": -8, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 10, "Do": "Look", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": -8, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.3, "Do": "Figure", "Target": "crowd1", "Yaw": -116.3, "ToYaw": -111.3, "Pitch": 0, "Distance": 271, "ToDistance": 329.6, "Height": 40, "ToHeight": 40, "Seconds": 0.9, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.3, "Do": "Figure", "Target": "crowd2", "Yaw": -99.3, "ToYaw": -97.4, "Pitch": 0, "Distance": 246.3, "ToDistance": 309.6, "Height": 40, "ToHeight": 40, "Seconds": 0.9, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.3, "Do": "Figure", "Target": "crowd3", "Yaw": -79.5, "ToYaw": -81.7, "Pitch": 0, "Distance": 247.1, "ToDistance": 310.3, "Height": 40, "ToHeight": 40, "Seconds": 0.9, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.3, "Do": "Figure", "Target": "crowd4", "Yaw": -62.8, "ToYaw": -67.8, "Pitch": 0, "Distance": 273.3, "ToDistance": 331.5, "Height": 40, "ToHeight": 40, "Seconds": 0.9, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.3, "Do": "Figure", "Target": "crowd5", "Yaw": 117.2, "ToYaw": 112.2, "Pitch": 0, "Distance": 273.3, "ToDistance": 331.5, "Height": 40, "ToHeight": 40, "Seconds": 0.9, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.3, "Do": "Figure", "Target": "crowd6", "Yaw": 100.5, "ToYaw": 98.3, "Pitch": 0, "Distance": 247.1, "ToDistance": 310.3, "Height": 40, "ToHeight": 40, "Seconds": 0.9, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.3, "Do": "Figure", "Target": "crowd7", "Yaw": 80.7, "ToYaw": 82.6, "Pitch": 0, "Distance": 246.3, "ToDistance": 309.6, "Height": 40, "ToHeight": 40, "Seconds": 0.9, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.3, "Do": "Figure", "Target": "crowd8", "Yaw": 63.7, "ToYaw": 68.7, "Pitch": 0, "Distance": 271, "ToDistance": 329.6, "Height": 40, "ToHeight": 40, "Seconds": 0.9, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.5, "Do": "Crumble", "Target": "creature", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13.2, "Do": "Figure", "Target": "crowd1", "Yaw": -111.3, "ToYaw": -111.3, "Pitch": 0, "Distance": 329.6, "ToDistance": 329.6, "Height": 40, "ToHeight": -330, "Seconds": 0.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13.2, "Do": "Figure", "Target": "crowd2", "Yaw": -97.4, "ToYaw": -97.4, "Pitch": 0, "Distance": 309.6, "ToDistance": 309.6, "Height": 40, "ToHeight": -330, "Seconds": 0.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13.2, "Do": "Figure", "Target": "crowd3", "Yaw": -81.7, "ToYaw": -81.7, "Pitch": 0, "Distance": 310.3, "ToDistance": 310.3, "Height": 40, "ToHeight": -330, "Seconds": 0.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13.2, "Do": "Figure", "Target": "crowd4", "Yaw": -67.8, "ToYaw": -67.8, "Pitch": 0, "Distance": 331.5, "ToDistance": 331.5, "Height": 40, "ToHeight": -330, "Seconds": 0.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13.2, "Do": "Figure", "Target": "crowd5", "Yaw": 112.2, "ToYaw": 112.2, "Pitch": 0, "Distance": 331.5, "ToDistance": 331.5, "Height": 40, "ToHeight": -330, "Seconds": 0.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13.2, "Do": "Figure", "Target": "crowd6", "Yaw": 98.3, "ToYaw": 98.3, "Pitch": 0, "Distance": 310.3, "ToDistance": 310.3, "Height": 40, "ToHeight": -330, "Seconds": 0.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13.2, "Do": "Figure", "Target": "crowd7", "Yaw": 82.6, "ToYaw": 82.6, "Pitch": 0, "Distance": 309.6, "ToDistance": 309.6, "Height": 40, "ToHeight": -330, "Seconds": 0.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13.2, "Do": "Figure", "Target": "crowd8", "Yaw": 68.7, "ToYaw": 68.7, "Pitch": 0, "Distance": 329.6, "ToDistance": 329.6, "Height": 40, "ToHeight": -330, "Seconds": 0.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.6, "Do": "Hide", "Target": "crowd1", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.6, "Do": "Hide", "Target": "crowd2", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.6, "Do": "Hide", "Target": "crowd3", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.6, "Do": "Hide", "Target": "crowd4", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.6, "Do": "Hide", "Target": "crowd5", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.6, "Do": "Hide", "Target": "crowd6", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.6, "Do": "Hide", "Target": "crowd7", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.6, "Do": "Hide", "Target": "crowd8", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.8, "Do": "Look", "Target": "", "Yaw": 128, "ToYaw": 128, "Pitch": -20, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15, "Do": "Particles", "Target": "drips", "Yaw": 136.6, "ToYaw": 136.6, "Pitch": 0, "Distance": 172, "ToDistance": 172, "Height": 205, "ToHeight": 205, "Seconds": 2.8, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.2, "Do": "Hide", "Target": "creature", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 16, "Do": "Figure", "Target": "monster", "Yaw": 136.6, "ToYaw": 136.6, "Pitch": 0, "Distance": 172, "ToDistance": 172, "Height": -330, "ToHeight": 40, "Seconds": 2.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 16, "Do": "Flicker", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 17, "Do": "Look", "Target": "", "Yaw": 128, "ToYaw": 128, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 21.6, "Do": "Figure", "Target": "monster", "Yaw": 136.6, "ToYaw": 136.6, "Pitch": 0, "Distance": 172, "ToDistance": 172, "Height": 40, "ToHeight": -330, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 23.4, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.2, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 23.7, "Do": "Hide", "Target": "monster", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "stare",
+			"Blocking": true,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 92, "ToYaw": 92, "Pitch": 3, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.3, "Do": "Particles", "Target": "drips", "Yaw": 110.8, "ToYaw": 110.8, "Pitch": 0, "Distance": 169, "ToDistance": 169, "Height": 205, "ToHeight": 205, "Seconds": 3, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.2, "Do": "Figure", "Target": "monster", "Yaw": 110.8, "ToYaw": 110.8, "Pitch": 0, "Distance": 169, "ToDistance": 169, "Height": -330, "ToHeight": 40, "Seconds": 3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.8, "Do": "Figure", "Target": "monster", "Yaw": 110.8, "ToYaw": 69.2, "Pitch": 0, "Distance": 169, "ToDistance": 169, "Height": 40, "ToHeight": 40, "Seconds": 4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Look", "Target": "", "Yaw": 75, "ToYaw": 75, "Pitch": 4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.6, "Do": "Figure", "Target": "monster", "Yaw": 69.2, "ToYaw": 69.2, "Pitch": 0, "Distance": 169, "ToDistance": 169, "Height": 40, "ToHeight": -330, "Seconds": 2.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.5, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.9, "Do": "Hide", "Target": "monster", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "hello",
+			"Blocking": true,
+			"Music": "none",
+			"Steps": [
+				{ "At": 0, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0.4, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": -30, "ToYaw": -30, "Pitch": -4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Figure", "Target": "creature", "Yaw": 171, "ToYaw": 171, "Pitch": 0, "Distance": 384.7, "ToDistance": 384.7, "Height": 40, "ToHeight": 40, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.5, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.8, "Do": "Look", "Target": "", "Yaw": -22, "ToYaw": -22, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.5, "Do": "Door", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5.5, "Do": "Figure", "Target": "creature", "Yaw": 171, "ToYaw": 178.7, "Pitch": 0, "Distance": 384.7, "ToDistance": 215.1, "Height": 40, "ToHeight": 40, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7.5, "Do": "Figure", "Target": "creature", "Yaw": 178.7, "ToYaw": 176.2, "Pitch": 0, "Distance": 215.1, "ToDistance": 150.3, "Height": 40, "ToHeight": 40, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.5, "Do": "Figure", "Target": "creature", "Yaw": 176.2, "ToYaw": 125, "Pitch": 0, "Distance": 150.3, "ToDistance": 100, "Height": 40, "ToHeight": 40, "Seconds": 1.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Text", "Target": "СУЩЕСТВО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3.5, "Value": 0, "Text": "Привет. Узнаёшь меня?", "Voice": "creature", "Clip": "" },
+				{ "At": 10, "Do": "Look", "Target": "", "Yaw": 128, "ToYaw": 128, "Pitch": 12, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.5, "Do": "Shake", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.6, "Value": 0.35, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 14.5, "Do": "Look", "Target": "", "Yaw": 128, "ToYaw": 128, "Pitch": 16, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.25, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15, "Do": "Figure", "Target": "creature", "Yaw": 125, "ToYaw": 125, "Pitch": 32, "Distance": 100, "ToDistance": 118, "Height": 40, "ToHeight": 80, "Seconds": 0.35, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.1, "Do": "Look", "Target": "", "Yaw": 118, "ToYaw": 118, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.35, "Do": "Figure", "Target": "creature", "Yaw": 125, "ToYaw": 125, "Pitch": 66, "Distance": 118, "ToDistance": 150, "Height": 80, "ToHeight": 108, "Seconds": 0.35, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.65, "Do": "Crumble", "Target": "creature", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.9, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.45, "Do": "Window", "Target": "", "Yaw": 90, "ToYaw": 90, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.45, "Do": "Shake", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1, "Value": 1.1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.45, "Do": "Flicker", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.45, "Do": "Particles", "Target": "dust", "Yaw": 118, "ToYaw": 118, "Pitch": 0, "Distance": 230, "ToDistance": 230, "Height": 150, "ToHeight": 150, "Seconds": 0.6, "Value": 2, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.45, "Do": "Particles", "Target": "dust", "Yaw": 110, "ToYaw": 110, "Pitch": 0, "Distance": 120, "ToDistance": 120, "Height": 215, "ToHeight": 215, "Seconds": 1, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.7, "Do": "Figure", "Target": "creature", "Yaw": 125, "ToYaw": 125, "Pitch": 84, "Distance": 150, "ToDistance": 300, "Height": 108, "ToHeight": 122, "Seconds": 0.45, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 16.15, "Do": "Figure", "Target": "creature", "Yaw": 125, "ToYaw": 123, "Pitch": 110, "Distance": 300, "ToDistance": 430, "Height": 122, "ToHeight": -190, "Seconds": 0.7, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 16.2, "Do": "Look", "Target": "", "Yaw": 110, "ToYaw": 110, "Pitch": -8, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 17, "Do": "Door", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 17.6, "Do": "Hide", "Target": "creature", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18.6, "Do": "Particles", "Target": "spray", "Yaw": 118, "ToYaw": 118, "Pitch": 0, "Distance": 820, "ToDistance": 820, "Height": -150, "ToHeight": -150, "Seconds": 1.6, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18.8, "Do": "Figure", "Target": "kraken", "Yaw": 118, "ToYaw": 118, "Pitch": 0, "Distance": 520, "ToDistance": 520, "Height": -900, "ToHeight": -900, "Seconds": 0, "Value": 0.15, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18.8, "Do": "Look", "Target": "", "Yaw": 104, "ToYaw": 104, "Pitch": -3, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 19, "Do": "Figure", "Target": "kraken", "Yaw": 118, "ToYaw": 104, "Pitch": 0, "Distance": 520, "ToDistance": 1500, "Height": -900, "ToHeight": -330, "Seconds": 4.8, "Value": 1.3, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 19, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 1.2, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 19.4, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.72, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 19.5, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 20.4, "Do": "Sound", "Target": "hull_groan", "Yaw": 104, "ToYaw": 104, "Pitch": 0, "Distance": 900, "ToDistance": 900, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 20.4, "Do": "Shake", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 0.4, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 25, "Do": "Figure", "Target": "kraken", "Yaw": 104, "ToYaw": 100, "Pitch": 0, "Distance": 1500, "ToDistance": 2300, "Height": -330, "ToHeight": -1000, "Seconds": 4.5, "Value": 1.3, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 25.2, "Do": "Sound", "Target": "kraken_call", "Yaw": 104, "ToYaw": 104, "Pitch": 0, "Distance": 1600, "ToDistance": 1600, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 25.5, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 26.5, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 28.5, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 29.8, "Do": "Hide", "Target": "kraken", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "finale",
+			"Blocking": true,
+			"Music": "chase",
+			"Steps": [
+				{ "At": 0, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.3, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Dawn", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 8, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 112, "ToYaw": 112, "Pitch": -4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Figure", "Target": "blackhole", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 2400, "ToDistance": 2400, "Height": 150, "ToHeight": 150, "Seconds": 0, "Value": 0.02, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.1, "Do": "Figure", "Target": "blackhole", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 2400, "ToDistance": 2400, "Height": 150, "ToHeight": 150, "Seconds": 7, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.6, "Do": "Sound", "Target": "kraken_call", "Yaw": 118, "ToYaw": 118, "Pitch": 0, "Distance": 2200, "ToDistance": 2200, "Height": -200, "ToHeight": -200, "Seconds": 0, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.2, "Do": "Sound", "Target": "hull_groan", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 600, "ToDistance": 600, "Height": -100, "ToHeight": -100, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.5, "Do": "Look", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": -4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8, "Do": "Figure", "Target": "creature", "Yaw": 141.3, "ToYaw": 141.3, "Pitch": 0, "Distance": 384.2, "ToDistance": 384.2, "Height": 40, "ToHeight": 40, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.2, "Do": "Figure", "Target": "creature", "Yaw": 141.3, "ToYaw": 90, "Pitch": 0, "Distance": 384.2, "ToDistance": 230, "Height": 40, "ToHeight": 40, "Seconds": 6.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9.5, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.5, "Do": "Look", "Target": "", "Yaw": 90, "ToYaw": 90, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18.5, "Do": "Text", "Target": "СУЩЕСТВО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 6, "Value": 0, "Text": "Зачем тебе обратно? Почему не хочешь остаться со мной?", "Voice": "creature", "Clip": "" },
+				{ "At": 25.5, "Do": "Text", "Target": "СУЩЕСТВО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4, "Value": 0, "Text": "Почему ты не хочешь остаться?", "Voice": "creature", "Clip": "" },
+				{ "At": 30.5, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 31.5, "Do": "Door", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 32.5, "Do": "Figure", "Target": "reach", "Yaw": 90, "ToYaw": 90, "Pitch": 0, "Distance": 230, "ToDistance": 230, "Height": 40, "ToHeight": 110, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 33.5, "Do": "Choice", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 34.1, "Do": "Look", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 35.7, "Do": "Free", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 44.5, "Do": "Text", "Target": "СУЩЕСТВО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4, "Value": 0, "Text": "Там холодно.", "Voice": "creature", "Clip": "" },
+				{ "At": 54.5, "Do": "Text", "Target": "СУЩЕСТВО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4, "Value": 0, "Text": "Там ничего нет.", "Voice": "creature", "Clip": "" },
+				{ "At": 64.5, "Do": "Text", "Target": "СУЩЕСТВО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4, "Value": 0, "Text": "Здесь всё твоё.", "Voice": "creature", "Clip": "" },
+				{ "At": 600, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0.3, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "finale_answer",
+			"Blocking": true,
+			"Music": "chase",
+			"Steps": [
+				{ "At": 0, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0.3, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Dawn", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 8, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 112, "ToYaw": 112, "Pitch": -4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Figure", "Target": "blackhole", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 2400, "ToDistance": 2400, "Height": 150, "ToHeight": 150, "Seconds": 0, "Value": 0.02, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.1, "Do": "Figure", "Target": "blackhole", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 2400, "ToDistance": 2400, "Height": 150, "ToHeight": 150, "Seconds": 7, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.6, "Do": "Sound", "Target": "kraken_call", "Yaw": 118, "ToYaw": 118, "Pitch": 0, "Distance": 2200, "ToDistance": 2200, "Height": -200, "ToHeight": -200, "Seconds": 0, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.2, "Do": "Sound", "Target": "hull_groan", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 600, "ToDistance": 600, "Height": -100, "ToHeight": -100, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.5, "Do": "Look", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": -4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8, "Do": "Figure", "Target": "creature", "Yaw": 141.3, "ToYaw": 141.3, "Pitch": 0, "Distance": 384.2, "ToDistance": 384.2, "Height": 40, "ToHeight": 40, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.2, "Do": "Figure", "Target": "creature", "Yaw": 141.3, "ToYaw": 90, "Pitch": 0, "Distance": 384.2, "ToDistance": 230, "Height": 40, "ToHeight": 40, "Seconds": 6.8, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9.5, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13, "Do": "Zoom", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 15.5, "Do": "Look", "Target": "", "Yaw": 90, "ToYaw": 90, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18.5, "Do": "Text", "Target": "СУЩЕСТВО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 6, "Value": 0, "Text": "Зачем тебе обратно? Почему не хочешь остаться со мной?", "Voice": "creature", "Clip": "" },
+				{ "At": 25, "Do": "Text", "Target": "ТЫ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4, "Value": 0, "Text": "Потому что с тобой всегда ночь.", "Voice": "hero", "Clip": "" },
+				{ "At": 25.5, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 26.5, "Do": "Door", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 27.5, "Do": "Figure", "Target": "reach", "Yaw": 90, "ToYaw": 90, "Pitch": 0, "Distance": 230, "ToDistance": 230, "Height": 40, "ToHeight": 110, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 28.5, "Do": "Choice", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 29.1, "Do": "Look", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 30.7, "Do": "Free", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 39.5, "Do": "Text", "Target": "СУЩЕСТВО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4, "Value": 0, "Text": "Там холодно.", "Voice": "creature", "Clip": "" },
+				{ "At": 49.5, "Do": "Text", "Target": "СУЩЕСТВО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4, "Value": 0, "Text": "Там ничего нет.", "Voice": "creature", "Clip": "" },
+				{ "At": 59.5, "Do": "Text", "Target": "СУЩЕСТВО", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 4, "Value": 0, "Text": "Здесь всё твоё.", "Voice": "creature", "Clip": "" },
+				{ "At": 600, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0.3, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "awakening",
+			"Blocking": true,
+			"Music": "none",
+			"Steps": [
+				{ "At": 0, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Fade", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4, "Do": "Text", "Target": "ВРАЧ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3.5, "Value": 0, "Text": "Доброе утро. Сегодня спокойно.", "Voice": "doctor", "Clip": "ward_1" },
+				{ "At": 8, "Do": "Text", "Target": "МЕДСЕСТРА", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0, "Text": "Это тот, с моста?", "Voice": "nurse", "Clip": "ward_2" },
+				{ "At": 11.3, "Do": "Text", "Target": "ВРАЧ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 6.7, "Value": 0, "Text": "Да. После расставания поехал ночью в ливень, машину занесло. Из воды достали, а в себя так и не пришёл.", "Voice": "doctor", "Clip": "ward_3" },
+				{ "At": 18, "Do": "Text", "Target": "МЕДСЕСТРА", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "Сколько уже?", "Voice": "nurse", "Clip": "ward_4" },
+				{ "At": 21, "Do": "Text", "Target": "ВРАЧ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.5, "Value": 0, "Text": "Пятый день.", "Voice": "doctor", "Clip": "ward_5" },
+				{ "At": 24, "Do": "Text", "Target": "МЕДСЕСТРА", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0, "Text": "Смотрите, пульс учащается.", "Voice": "nurse", "Clip": "ward_6" },
+				{ "At": 27.5, "Do": "Text", "Target": "ВРАЧ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3.5, "Value": 0, "Text": "Он просыпается.", "Voice": "doctor", "Clip": "ward_7" },
+				{ "At": 32, "Do": "Fade", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 1, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d1_voice",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Text", "Target": "ГОЛОС В ЭФИРЕ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0, "Text": "…не спеши. Ты уже был здесь…", "Voice": "hero", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d2_deck",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.8, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Particles", "Target": "sparks", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 212, "ToHeight": 212, "Seconds": 0.4, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Shake", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.6, "Value": 0.3, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sound", "Target": "hull_hit", "Yaw": -60, "ToYaw": -60, "Pitch": 0, "Distance": 150, "ToDistance": 150, "Height": 260, "ToHeight": 260, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.3, "Do": "Sound", "Target": "hull_hit", "Yaw": 10, "ToYaw": 10, "Pitch": 0, "Distance": 120, "ToDistance": 120, "Height": 260, "ToHeight": 260, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.3, "Do": "Particles", "Target": "dust", "Yaw": 10, "ToYaw": 10, "Pitch": 0, "Distance": 120, "ToDistance": 120, "Height": 210, "ToHeight": 210, "Seconds": 0.6, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.3, "Do": "Shake", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.5, "Value": 0.2, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.6, "Do": "Sound", "Target": "hull_hit", "Yaw": 70, "ToYaw": 70, "Pitch": 0, "Distance": 150, "ToDistance": 150, "Height": 260, "ToHeight": 260, "Seconds": 0, "Value": 0.45, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d3_hand",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "handprint", "Yaw": -6, "ToYaw": -6, "Pitch": 0, "Distance": 192, "ToDistance": 192, "Height": 150, "ToHeight": 150, "Seconds": 0, "Value": 0.01, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.1, "Do": "Figure", "Target": "handprint", "Yaw": -6, "ToYaw": -6, "Pitch": 0, "Distance": 192, "ToDistance": 192, "Height": 150, "ToHeight": 150, "Seconds": 3.5, "Value": 0.55, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.3, "Do": "Sound", "Target": "glass_squeak", "Yaw": -6, "ToYaw": -6, "Pitch": 0, "Distance": 192, "ToDistance": 192, "Height": 150, "ToHeight": 150, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8, "Do": "Figure", "Target": "handprint", "Yaw": -6, "ToYaw": -6, "Pitch": 0, "Distance": 192, "ToDistance": 192, "Height": 150, "ToHeight": 150, "Seconds": 4, "Value": 0.01, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.2, "Do": "Hide", "Target": "handprint", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d4_tape",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Tape", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 5, "Value": 0, "Text": "ты опять тут", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d5_bolt",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "taken",
+			"Blocking": true,
+			"Music": "none",
+			"Steps": [
+				{ "At": 0, "Do": "Flicker", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.2, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.2, "Do": "Figure", "Target": "monster", "Yaw": -68, "ToYaw": -68, "Pitch": -12, "Distance": 105, "ToDistance": 105, "Height": 40, "ToHeight": 40, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.2, "Do": "Particles", "Target": "drips", "Yaw": -68, "ToYaw": -68, "Pitch": 0, "Distance": 105, "ToDistance": 105, "Height": 205, "ToHeight": 205, "Seconds": 6, "Value": 0.4, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.4, "Do": "Look", "Target": "", "Yaw": -66, "ToYaw": -66, "Pitch": 8, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.4, "Do": "Text", "Target": "ШЁПОТ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.6, "Value": 0, "Text": "Вот ты где.", "Voice": "monster", "Clip": "" },
+				{ "At": 8, "Do": "Fade", "Target": "black", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 1, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d1_buoy",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "buoy", "Yaw": -45, "ToYaw": -135, "Pitch": 0, "Distance": 3500, "ToDistance": 3500, "Height": -150, "ToHeight": -150, "Seconds": 23, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 23.2, "Do": "Hide", "Target": "buoy", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d1_end",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 2.5, "Do": "Sound", "Target": "knock", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 200, "ToDistance": 200, "Height": 140, "ToHeight": 140, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.6, "Do": "Sound", "Target": "knock", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 200, "ToDistance": 200, "Height": 140, "ToHeight": 140, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.7, "Do": "Sound", "Target": "knock", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 200, "ToDistance": 200, "Height": 140, "ToHeight": 140, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Sound", "Target": "knock", "Yaw": 180, "ToYaw": 180, "Pitch": 0, "Distance": 200, "ToDistance": 200, "Height": 140, "ToHeight": 140, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n1_horn",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "foghorn", "Yaw": 70, "ToYaw": 70, "Pitch": 0, "Distance": 30000, "ToDistance": 30000, "Height": 300, "ToHeight": 300, "Seconds": 0, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 13, "Do": "Sound", "Target": "foghorn", "Yaw": 78, "ToYaw": 78, "Pitch": 0, "Distance": 40000, "ToDistance": 40000, "Height": 300, "ToHeight": 300, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n1_list",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "hull_groan", "Yaw": 90, "ToYaw": 90, "Pitch": 0, "Distance": 400, "ToDistance": 400, "Height": -50, "ToHeight": -50, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 1.2, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Sound", "Target": "latch", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 130, "ToDistance": 130, "Height": 90, "ToHeight": 90, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.5, "Do": "Sound", "Target": "hatch", "Yaw": 150, "ToYaw": 150, "Pitch": 0, "Distance": 150, "ToDistance": 150, "Height": 60, "ToHeight": 60, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 5, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n1_end",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 2.5, "Do": "Sound", "Target": "crackle", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3, "Do": "Text", "Target": "ГОЛОС В ЭФИРЕ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.6, "Value": 0, "Text": "Ещё четыре.", "Voice": "hero", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d2_lamps",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "streetlamp", "Yaw": 46, "ToYaw": 134, "Pitch": 0, "Distance": 4500, "ToDistance": 4500, "Height": -150, "ToHeight": -150, "Seconds": 75, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 75.2, "Do": "Hide", "Target": "streetlamp", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1, "Do": "Figure", "Target": "streetlamp_blink", "Yaw": 47, "ToYaw": 133, "Pitch": 0, "Distance": 5200, "ToDistance": 5200, "Height": -150, "ToHeight": -150, "Seconds": 79, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 80.2, "Do": "Hide", "Target": "streetlamp_blink", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d2_end",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 2.5, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.3, "Value": 0.12, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.1, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.25, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.35, "Value": 0.18, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5.7, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n2_trawler",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "trawler", "Yaw": -46, "ToYaw": -134, "Pitch": 0, "Distance": 6500, "ToDistance": 6500, "Height": -150, "ToHeight": -150, "Seconds": 60, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 60.2, "Do": "Hide", "Target": "trawler", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 20, "Do": "Sound", "Target": "foghorn", "Yaw": -80, "ToYaw": -80, "Pitch": 0, "Distance": 9000, "ToDistance": 9000, "Height": 500, "ToHeight": 500, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n2_below",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "knock", "Yaw": 30, "ToYaw": 30, "Pitch": 0, "Distance": 320, "ToDistance": 320, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 0.9, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.6, "Do": "Sound", "Target": "knock", "Yaw": 35, "ToYaw": 35, "Pitch": 0, "Distance": 320, "ToDistance": 320, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 0.9, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.2, "Do": "Sound", "Target": "knock", "Yaw": 40, "ToYaw": 40, "Pitch": 0, "Distance": 320, "ToDistance": 320, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 0.9, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Sound", "Target": "hull_groan", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 400, "ToDistance": 400, "Height": -100, "ToHeight": -100, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n2_list",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "hull_groan", "Yaw": 90, "ToYaw": 90, "Pitch": 0, "Distance": 400, "ToDistance": 400, "Height": -50, "ToHeight": -50, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 1.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Sound", "Target": "latch", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 130, "ToDistance": 130, "Height": 90, "ToHeight": 90, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.5, "Do": "Sound", "Target": "hatch", "Yaw": 150, "ToYaw": 150, "Pitch": 0, "Distance": 150, "ToDistance": 150, "Height": 60, "ToHeight": 60, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 5, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n2_end",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 2.5, "Do": "Sound", "Target": "crackle", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3, "Do": "Text", "Target": "ГОЛОС В ЭФИРЕ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.6, "Value": 0, "Text": "Ещё три.", "Voice": "hero", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d3_debris",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "debris", "Yaw": 45, "ToYaw": 135, "Pitch": 0, "Distance": 3000, "ToDistance": 3000, "Height": -150, "ToHeight": -150, "Seconds": 20, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 20.2, "Do": "Hide", "Target": "debris", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d3_lantern",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "lantern", "Yaw": -46, "ToYaw": -134, "Pitch": 0, "Distance": 4000, "ToDistance": 4000, "Height": -150, "ToHeight": -150, "Seconds": 70, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 70.2, "Do": "Hide", "Target": "lantern", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 25, "Do": "Sound", "Target": "foghorn", "Yaw": 10, "ToYaw": 10, "Pitch": 0, "Distance": 25000, "ToDistance": 25000, "Height": 300, "ToHeight": 300, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d3_tape",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "crackle", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.3, "Do": "Tape", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 9, "Value": 0, "Text": "ВХОДЯЩЕЕ · БЕЗ ПОЗЫВНОГО\nТы всё делаешь правильно. Не останавливайся.", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d3_end",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 2.5, "Do": "Figure", "Target": "handprint", "Yaw": -6, "ToYaw": -6, "Pitch": 0, "Distance": 192, "ToDistance": 192, "Height": 150, "ToHeight": 150, "Seconds": 0, "Value": 0.01, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.6, "Do": "Figure", "Target": "handprint", "Yaw": -6, "ToYaw": -6, "Pitch": 0, "Distance": 192, "ToDistance": 192, "Height": 150, "ToHeight": 150, "Seconds": 3, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.8, "Do": "Sound", "Target": "glass_squeak", "Yaw": -6, "ToYaw": -6, "Pitch": 0, "Distance": 192, "ToDistance": 192, "Height": 150, "ToHeight": 150, "Seconds": 0, "Value": 0.4, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.5, "Do": "Figure", "Target": "handprint2", "Yaw": 8, "ToYaw": 8, "Pitch": 0, "Distance": 192.82, "ToDistance": 192.82, "Height": 146, "ToHeight": 146, "Seconds": 0, "Value": 0.01, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.6, "Do": "Figure", "Target": "handprint2", "Yaw": 8, "ToYaw": 8, "Pitch": 0, "Distance": 192.82, "ToDistance": 192.82, "Height": 146, "ToHeight": 146, "Seconds": 3, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.8, "Do": "Sound", "Target": "glass_squeak", "Yaw": 8, "ToYaw": 8, "Pitch": 0, "Distance": 192.82, "ToDistance": 192.82, "Height": 146, "ToHeight": 146, "Seconds": 0, "Value": 0.4, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8.5, "Do": "Figure", "Target": "handprint", "Yaw": -6, "ToYaw": -6, "Pitch": 0, "Distance": 192, "ToDistance": 192, "Height": 150, "ToHeight": 150, "Seconds": 3.5, "Value": 0.01, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Figure", "Target": "handprint2", "Yaw": 8, "ToYaw": 8, "Pitch": 0, "Distance": 192.82, "ToDistance": 192.82, "Height": 146, "ToHeight": 146, "Seconds": 3.5, "Value": 0.01, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.6, "Do": "Hide", "Target": "handprint", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12.6, "Do": "Hide", "Target": "handprint2", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n3_shade",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "shade", "Yaw": 141.34, "ToYaw": 99.46, "Pitch": 0, "Distance": 384.19, "ToDistance": 243.31, "Height": 40, "ToHeight": 40, "Seconds": 7, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7.2, "Do": "Sound", "Target": "hatch", "Yaw": 99.46, "ToYaw": 99.46, "Pitch": 0, "Distance": 305, "ToDistance": 305, "Height": 40, "ToHeight": 40, "Seconds": 0, "Value": 0.35, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 11.5, "Do": "Figure", "Target": "shade", "Yaw": 99.46, "ToYaw": 48.14, "Pitch": 0, "Distance": 243.31, "ToDistance": 322.22, "Height": 40, "ToHeight": 40, "Seconds": 7, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18.6, "Do": "Hide", "Target": "shade", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n3_drag",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "suction", "Yaw": -50, "ToYaw": -50, "Pitch": 0, "Distance": 330, "ToDistance": 330, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.5, "Do": "Sound", "Target": "suction", "Yaw": -90, "ToYaw": -90, "Pitch": 0, "Distance": 330, "ToDistance": 330, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5, "Do": "Sound", "Target": "suction", "Yaw": -130, "ToYaw": -130, "Pitch": 0, "Distance": 330, "ToDistance": 330, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Sound", "Target": "hull_groan", "Yaw": -150, "ToYaw": -150, "Pitch": 0, "Distance": 400, "ToDistance": 400, "Height": -100, "ToHeight": -100, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n3_tape",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "crackle", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.3, "Do": "Tape", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 9, "Value": 0, "Text": "ВХОДЯЩЕЕ · БЕЗ ПОЗЫВНОГО\nГолос в эфире тебя путает. Слушай меня.", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n3_thunder",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "thunder", "Yaw": 120, "ToYaw": 120, "Pitch": 0, "Distance": 30000, "ToDistance": 30000, "Height": 2000, "ToHeight": 2000, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6, "Do": "Sound", "Target": "hull_groan", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 400, "ToDistance": 400, "Height": -50, "ToHeight": -50, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n3_end",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 2.5, "Do": "Sound", "Target": "crackle", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3, "Do": "Text", "Target": "ГОЛОС В ЭФИРЕ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.6, "Value": 0, "Text": "Ещё две.", "Voice": "hero", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d4_chairs",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "chair", "Yaw": -45, "ToYaw": -45, "Pitch": 0, "Distance": 3300, "ToDistance": 3300, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 1.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Figure", "Target": "chair", "Yaw": -45, "ToYaw": -135, "Pitch": 0, "Distance": 3300, "ToDistance": 3300, "Height": -150, "ToHeight": -150, "Seconds": 21, "Value": 1.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 21.2, "Do": "Hide", "Target": "chair", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.5, "Do": "Figure", "Target": "chair2", "Yaw": -46, "ToYaw": -46, "Pitch": 0, "Distance": 3600, "ToDistance": 3600, "Height": -150, "ToHeight": -150, "Seconds": 0, "Value": 1.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.5, "Do": "Figure", "Target": "chair2", "Yaw": -46, "ToYaw": -134, "Pitch": 0, "Distance": 3600, "ToDistance": 3600, "Height": -150, "ToHeight": -150, "Seconds": 23, "Value": 1.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 24.7, "Do": "Hide", "Target": "chair2", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d4_stern",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "shade", "Yaw": -172.44, "ToYaw": -172.44, "Pitch": 0, "Distance": 911.9, "ToDistance": 911.9, "Height": -330, "ToHeight": -90, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1, "Do": "Figure", "Target": "shade", "Yaw": -172.44, "ToYaw": -172.44, "Pitch": 0, "Distance": 911.9, "ToDistance": 911.9, "Height": -90, "ToHeight": 40, "Seconds": 2.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.6, "Do": "Figure", "Target": "shade", "Yaw": -172.44, "ToYaw": -171.92, "Pitch": 0, "Distance": 911.9, "ToDistance": 853.5, "Height": 40, "ToHeight": 40, "Seconds": 1.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4.8, "Do": "Figure", "Target": "shade", "Yaw": -171.92, "ToYaw": -171.25, "Pitch": 0, "Distance": 853.5, "ToDistance": 789.2, "Height": 40, "ToHeight": 40, "Seconds": 1.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 26, "Do": "Figure", "Target": "shade", "Yaw": -171.25, "ToYaw": -171.92, "Pitch": 0, "Distance": 789.2, "ToDistance": 853.5, "Height": 40, "ToHeight": 40, "Seconds": 1.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 27.3, "Do": "Figure", "Target": "shade", "Yaw": -171.92, "ToYaw": -172.44, "Pitch": 0, "Distance": 853.5, "ToDistance": 911.9, "Height": 40, "ToHeight": 40, "Seconds": 1.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 28.5, "Do": "Figure", "Target": "shade", "Yaw": -172.44, "ToYaw": -172.44, "Pitch": 0, "Distance": 911.9, "ToDistance": 911.9, "Height": 40, "ToHeight": -330, "Seconds": 0.7, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 28.8, "Do": "Particles", "Target": "plunge", "Yaw": -172.44, "ToYaw": -172.44, "Pitch": 0, "Distance": 911.9, "ToDistance": 911.9, "Height": -150, "ToHeight": -150, "Seconds": 1, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 29.5, "Do": "Hide", "Target": "shade", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d4_end",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 2.5, "Do": "Sound", "Target": "knock", "Yaw": 40, "ToYaw": 40, "Pitch": 0, "Distance": 330, "ToDistance": 330, "Height": -160, "ToHeight": -160, "Seconds": 0, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 4, "Do": "Sound", "Target": "knock", "Yaw": -100, "ToYaw": -100, "Pitch": 0, "Distance": 330, "ToDistance": 330, "Height": -160, "ToHeight": -160, "Seconds": 0, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 5.2, "Do": "Sound", "Target": "knock", "Yaw": 170, "ToYaw": 170, "Pitch": 0, "Distance": 340, "ToDistance": 340, "Height": -160, "ToHeight": -160, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6, "Do": "Sound", "Target": "knock", "Yaw": 120, "ToYaw": 120, "Pitch": 0, "Distance": 330, "ToDistance": 330, "Height": -160, "ToHeight": -160, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.6, "Do": "Sound", "Target": "knock", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 330, "ToDistance": 330, "Height": -160, "ToHeight": -160, "Seconds": 0, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 7, "Do": "Sound", "Target": "knock", "Yaw": 80, "ToYaw": 80, "Pitch": 0, "Distance": 330, "ToDistance": 330, "Height": -160, "ToHeight": -160, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n4_lamps",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "streetlamp", "Yaw": 45, "ToYaw": 135, "Pitch": 0, "Distance": 2600, "ToDistance": 2600, "Height": -150, "ToHeight": -150, "Seconds": 17, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 17.2, "Do": "Hide", "Target": "streetlamp", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.5, "Do": "Figure", "Target": "streetlamp_blink", "Yaw": 46, "ToYaw": 134, "Pitch": 0, "Distance": 3000, "ToDistance": 3000, "Height": -150, "ToHeight": -150, "Seconds": 19, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 21.7, "Do": "Hide", "Target": "streetlamp_blink", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n4_horns",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "foghorn", "Yaw": -60, "ToYaw": -60, "Pitch": 0, "Distance": 25000, "ToDistance": 25000, "Height": 300, "ToHeight": 300, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Sound", "Target": "foghorn", "Yaw": 170, "ToYaw": 170, "Pitch": 0, "Distance": 25000, "ToDistance": 25000, "Height": 300, "ToHeight": 300, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18, "Do": "Sound", "Target": "foghorn", "Yaw": 70, "ToYaw": 70, "Pitch": 0, "Distance": 18000, "ToDistance": 18000, "Height": 300, "ToHeight": 300, "Seconds": 0, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n4_tape",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "crackle", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.3, "Do": "Tape", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 10, "Value": 0, "Text": "ДЕНЬ 1 ДЕНЬ 2 ДЕНЬ 3 ДЕНЬ 4 ДЕНЬ 5\nДЕНЬ 1 ДЕНЬ 2 ДЕНЬ 3 ДЕНЬ 4 ДЕНЬ 5\nДЕНЬ 1 ДЕНЬ 2 ДЕНЬ", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n4_knock",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "knock", "Yaw": 90, "ToYaw": 90, "Pitch": 0, "Distance": 205, "ToDistance": 205, "Height": 150, "ToHeight": 150, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.2, "Do": "Sound", "Target": "knock", "Yaw": 90, "ToYaw": 90, "Pitch": 0, "Distance": 205, "ToDistance": 205, "Height": 150, "ToHeight": 150, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.4, "Do": "Sound", "Target": "knock", "Yaw": 90, "ToYaw": 90, "Pitch": 0, "Distance": 205, "ToDistance": 205, "Height": 150, "ToHeight": 150, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 8, "Do": "Sound", "Target": "hull_groan", "Yaw": 60, "ToYaw": 60, "Pitch": 0, "Distance": 400, "ToDistance": 400, "Height": -100, "ToHeight": -100, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n4_list",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "hull_groan", "Yaw": -90, "ToYaw": -90, "Pitch": 0, "Distance": 400, "ToDistance": 400, "Height": -50, "ToHeight": -50, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 1.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Sound", "Target": "latch", "Yaw": -210, "ToYaw": -210, "Pitch": 0, "Distance": 130, "ToDistance": 130, "Height": 90, "ToHeight": 90, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.5, "Do": "Sound", "Target": "hatch", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 150, "ToDistance": 150, "Height": 60, "ToHeight": 60, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 5, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n4_end",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 2.5, "Do": "Sound", "Target": "crackle", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3, "Do": "Text", "Target": "ГОЛОС В ЭФИРЕ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.6, "Value": 0, "Text": "Ещё одна.", "Voice": "hero", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d5_horn",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "foghorn", "Yaw": 5, "ToYaw": 5, "Pitch": 0, "Distance": 30000, "ToDistance": 30000, "Height": 300, "ToHeight": 300, "Seconds": 0, "Value": 0.7, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 12, "Do": "Sound", "Target": "foghorn", "Yaw": -20, "ToYaw": -20, "Pitch": 0, "Distance": 20000, "ToDistance": 20000, "Height": 300, "ToHeight": 300, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d5_lamps",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "streetlamp", "Yaw": 45, "ToYaw": 135, "Pitch": 0, "Distance": 2800, "ToDistance": 2800, "Height": -150, "ToHeight": -150, "Seconds": 18, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 18.2, "Do": "Hide", "Target": "streetlamp", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Figure", "Target": "streetlamp_dead", "Yaw": 46, "ToYaw": 134, "Pitch": 0, "Distance": 3200, "ToDistance": 3200, "Height": -150, "ToHeight": -150, "Seconds": 20, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 22.2, "Do": "Hide", "Target": "streetlamp_dead", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d5_list",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "hull_groan", "Yaw": 90, "ToYaw": 90, "Pitch": 0, "Distance": 400, "ToDistance": 400, "Height": -50, "ToHeight": -50, "Seconds": 0, "Value": 0.8, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 1.4, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Sound", "Target": "latch", "Yaw": -30, "ToYaw": -30, "Pitch": 0, "Distance": 130, "ToDistance": 130, "Height": 90, "ToHeight": 90, "Seconds": 0, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.5, "Do": "Sound", "Target": "hatch", "Yaw": 150, "ToYaw": 150, "Pitch": 0, "Distance": 150, "ToDistance": 150, "Height": 60, "ToHeight": 60, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 9, "Do": "Sway", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 5, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "d5_end",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 2.5, "Do": "Sound", "Target": "crackle", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3, "Do": "Text", "Target": "ГОЛОС В ЭФИРЕ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3, "Value": 0, "Text": "Не оборачивайся сразу.", "Voice": "hero", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n5_voice",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Sound", "Target": "crackle", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.5, "Do": "Text", "Target": "ГОЛОС В ЭФИРЕ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.4, "Value": 0, "Text": "Не оглядывайся.", "Voice": "hero", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n5_light",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 0, "Do": "Figure", "Target": "trawler", "Yaw": 44, "ToYaw": -44, "Pitch": 0, "Distance": 12000, "ToDistance": 12000, "Height": -150, "ToHeight": -150, "Seconds": 45, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 45.2, "Do": "Hide", "Target": "trawler", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "n5_end",
+			"Blocking": false,
+			"Music": "",
+			"Steps": [
+				{ "At": 2.5, "Do": "Sound", "Target": "kraken_call", "Yaw": 150, "ToYaw": 150, "Pitch": 0, "Distance": 6000, "ToDistance": 6000, "Height": 0, "ToHeight": 0, "Seconds": 0, "Value": 0.5, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "door_breach",
+			"Blocking": true,
+			"Music": "none",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": -4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.3, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Figure", "Target": "monster", "Yaw": 168.69, "ToYaw": 168.69, "Pitch": 0, "Distance": 265.15, "ToDistance": 265.15, "Height": 40, "ToHeight": 40, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.6, "Do": "Flicker", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.8, "Do": "Door", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.2, "Value": 0.6, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.6, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.8, "Do": "Figure", "Target": "monster", "Yaw": 168.69, "ToYaw": 180, "Pitch": 0, "Distance": 265.15, "ToDistance": 165, "Height": 40, "ToHeight": 40, "Seconds": 2.4, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.6, "Do": "Fade", "Target": "black", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.4, "Value": 1, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "taken_window",
+			"Blocking": true,
+			"Music": "none",
+			"Steps": [
+				{ "At": 0, "Do": "Flicker", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.3, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": -2, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.2, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.2, "Do": "Figure", "Target": "monster", "Yaw": -68, "ToYaw": -68, "Pitch": -6, "Distance": 256.7, "ToDistance": 256.7, "Height": 40, "ToHeight": 40, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.2, "Do": "Particles", "Target": "drips", "Yaw": -68, "ToYaw": -68, "Pitch": 0, "Distance": 256.7, "ToDistance": 256.7, "Height": 190, "ToHeight": 190, "Seconds": 6, "Value": 0.3, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.4, "Do": "Look", "Target": "", "Yaw": -66, "ToYaw": -66, "Pitch": 6, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 3.2, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 6.4, "Do": "Text", "Target": "ШЁПОТ", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 2.6, "Value": 0, "Text": "Вот ты где.", "Voice": "monster", "Clip": "" },
+				{ "At": 8, "Do": "Fade", "Target": "black", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 1, "Text": "", "Voice": "", "Clip": "" }
+			]
+		},
+		{
+			"Id": "door_breach_sill",
+			"Blocking": true,
+			"Music": "none",
+			"Steps": [
+				{ "At": 0, "Do": "Look", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": -4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.5, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Bolt", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 0.3, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0, "Do": "Figure", "Target": "monster", "Yaw": 168.69, "ToYaw": 168.69, "Pitch": 0, "Distance": 265.15, "ToDistance": 265.15, "Height": 40, "ToHeight": 40, "Seconds": 0, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.6, "Do": "Flicker", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 0.8, "Do": "Door", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.2, "Value": 1, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 1.6, "Do": "Lamp", "Target": "", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2, "Do": "Figure", "Target": "monster", "Yaw": 168.69, "ToYaw": 180, "Pitch": 0, "Distance": 265.15, "ToDistance": 230, "Height": 40, "ToHeight": 40, "Seconds": 1.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 2.2, "Do": "Look", "Target": "", "Yaw": 180, "ToYaw": 180, "Pitch": 4, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.6, "Value": 0, "Text": "", "Voice": "", "Clip": "" },
+				{ "At": 3.8, "Do": "Fade", "Target": "black", "Yaw": 0, "ToYaw": 0, "Pitch": 0, "Distance": 0, "ToDistance": 0, "Height": 0, "ToHeight": 0, "Seconds": 1.4, "Value": 1, "Text": "", "Voice": "", "Clip": "" }
+			]
+		}
+	]
+}

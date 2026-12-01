@@ -1,0 +1,18 @@
+# Unreal Engine: всё, что движок пересобирает сам
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Visual Studio: решение и проекты создаются из .uproject
+.vs/
+*.sln
+*.slnx
+*.suo
+*.vcxproj*
+
+# Журналы порядка чтения файлов, которые пишет упаковка
+Build/**/FileOpenOrder/
+
+# Сдаваемая сборка и её архив: собираются командой из README.md
+Dist/

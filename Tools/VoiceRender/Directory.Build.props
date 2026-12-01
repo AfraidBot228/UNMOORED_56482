@@ -1,0 +1,7 @@
+<Project>
+  <!-- Сборка инструмента — в Saved/ (он в .gitignore), а не рядом с исходниками. -->
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)..\..\Saved\VoiceRender\obj\</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(MSBuildThisFileDirectory)..\..\Saved\VoiceRender\bin\</BaseOutputPath>
+  </PropertyGroup>
+</Project>
